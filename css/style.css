@@ -1,0 +1,466 @@
+h1,
+h2,
+h3,
+h3,
+p {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+@font-face {
+  font-family: Days-One;
+  src: url(../fonts/DaysOne-Regular.ttf);
+}
+
+@font-face {
+  font-family: ChakraPetch-700;
+  src: url(../fonts/ChakraPetch-Bold.ttf);
+}
+
+@font-face {
+  font-family: ChakraPetch-500;
+  src: url(../fonts/ChakraPetch-Medium.ttf);
+}
+
+@font-face {
+  font-family: ChakraPetch-400;
+  src: url(../fonts/ChakraPetch-Regular.ttf);
+}
+
+:root {
+  --yellow: #cbfe1c;
+  --border-color: #252d3a;
+}
+
+body {
+  font-family: Days-One;
+}
+
+nav {
+  font-family: ChakraPetch-400;
+}
+
+.navbar {
+  --bs-navbar-padding-y: 1rem;
+}
+
+.navbar-toggler-icon {
+  filter: invert(1);
+}
+
+.nav-link {
+  color: #fff !important;
+  transition: color 0.2s;
+}
+
+.nav-link:hover {
+  color: #cbfe1c !important;
+}
+
+.text-warning {
+  color: #cbfe1c !important;
+}
+
+.bg-dark {
+  background-color: #0b0e13 !important;
+}
+
+.btn-warning {
+  --bs-btn-bg: #cbfe1c;
+  --bs-btn-border-color: none;
+  --bs-btn-hover-bg: #cbfe1c;
+}
+
+.btn-success {
+  --bs-btn-color: var(--yellow);
+  --bs-btn-bg: transparent;
+  --bs-btn-border-color: var(--yellow);
+  --bs-btn-hover-bg: #cbfe1c;
+  --bs-btn-hover-border-color: var(--yellow);
+  --bs-btn-hover-color: #000;
+}
+
+.border-bottom {
+  --bs-border-color: #2a3242;
+}
+
+.container {
+  max-width: 1250px;
+}
+
+.section1 .container {
+  max-width: 1200px;
+}
+
+.section1 {
+  background-image: url(../images/imgi_77_hero-bg-H6PoyNYD.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  min-height: 100vh;
+  position: relative;
+  z-index: 0;
+}
+
+.section1::after {
+  content: "";
+  background-color: rgba(0, 0, 0, 0.88);
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.section1 .left h1 {
+  font-size: 60px;
+  color: white;
+}
+
+.section1 .right {
+  position: relative;
+}
+
+.section1 .right img {
+  width: 100%;
+  margin-top: 20px;
+  height: 400px;
+  object-fit: cover;
+  border: 4px solid var(--yellow);
+  border-radius: 20px;
+}
+
+.rewarding {
+  background-color: black;
+  width: 170px;
+  height: 70px;
+  padding: 40px 20px 40px;
+  border: 2px solid var(--border-color);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  position: absolute;
+  top: 88%;
+  left: -2%;
+}
+
+.btn-shine {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-shine::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(
+    to right,
+    transparent,
+    rgba(255, 255, 255, 0.3),
+    transparent
+  );
+  transition: left 1s ease;
+}
+
+.btn-shine:hover::before {
+  left: 200%;
+}
+
+.section2 .title p,
+.section3 .title p,
+.section4 .title p,
+.section5 .title p {
+  color: var(--yellow);
+  font-family: ChakraPetch-700;
+  position: relative;
+}
+
+.section2 .title p::after,
+.section3 .title p::after,
+.section4 .title p::after,
+.section5 .title p::after {
+  content: "";
+  background-image: linear-gradient(to right, var(--yellow), #0b0e13);
+  width: 60px;
+  height: 3px;
+  position: absolute;
+  top: 50%;
+  left: 55%;
+  transform: translateY(-50%);
+}
+
+.section2 .title p::before,
+.section3 .title p::before,
+.section4 .title p::before,
+.section5 .title p::before {
+  content: "";
+  background-image: linear-gradient(to left, var(--yellow), #0b0e13);
+  width: 60px;
+  height: 3px;
+  position: absolute;
+  top: 50%;
+  left: 40%;
+  transform: translateY(-50%);
+}
+
+.carousel-control-next,
+.carousel-control-prev {
+  width: 5%;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-image: none;
+  border: 2px solid var(--border-color);
+  border-radius: 50%;
+  padding: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.section2 .container {
+  max-width: 1320px;
+}
+
+.w-30 {
+  width: 30% !important;
+}
+
+.section2 .carousel-item .my-img {
+  height: 300px;
+  overflow: hidden;
+  transition: all 0.2s;
+}
+
+.section2 .carousel-item .my-img img:hover {
+  border: solid 2px var(--yellow);
+}
+
+.section3 .row .item,
+.section4 .row .item {
+  background-color: #1a1a1a;
+  border: 1px solid var(--border-color);
+  border-radius: 15px;
+  color: white;
+  height: 280px;
+  transition: all 0.3s;
+  position: relative;
+}
+
+.section3 .row .item:hover {
+  border: 1px solid var(--yellow);
+}
+
+.section3 .row .item:hover .i-bg {
+  color: black;
+  background-color: var(--yellow);
+}
+
+.section3 .row .i-bg {
+  color: var(--yellow);
+  background-color: #1e2939;
+  width: 65px;
+  height: 65px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.3s;
+}
+.section3 .row {
+  position: relative;
+}
+.section3 .row::after {
+  content: "";
+  background-image: linear-gradient(
+    to right,
+    black,
+    var(--yellow) 20%,
+    var(--yellow) 80%,
+    black
+  );
+  width: 600px;
+  height: 2px;
+  position: absolute;
+  top: 107%;
+  left: 50%;
+  transform: translate(-50%);
+  box-shadow: 0px 0px 10px var(--yellow);
+}
+
+.section3 .photos {
+  background-image: radial-gradient(var(--yellow), transparent 62%, #0b0e13);
+  width: 95%;
+  margin: auto;
+  height: 380px;
+}
+
+.pb-100 {
+  padding-bottom: 100px;
+}
+
+.marquee-wrapper {
+  overflow: hidden; /* hides items outside the container */
+  width: 100%;
+}
+
+.marquee-track {
+  display: flex;
+  gap: 16px;
+  width: max-content; /* takes the full width of all items */
+  animation: marquee-left 30s linear infinite;
+}
+
+.marquee-track.reverse {
+  animation: marquee-right 30s linear infinite;
+}
+
+.marquee-item {
+  width: 100px;
+  height: 100px;
+  border-radius: 16px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.marquee-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Row 1 - moves left */
+@keyframes marquee-left {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* Row 2 - moves right */
+@keyframes marquee-right {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.section4 .row .item::after {
+  content: "PHANTOM";
+  font-family: ChakraPetch-700;
+  font-size: 18px;
+  position: absolute;
+  top: 72%;
+  left: 70%;
+  transform: rotate(90deg);
+}
+
+.section4 .row .item {
+  background-image: url(../images/imgi_23_avatar-1-Bk0fx3lX.png);
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.section4 .gray-overlay {
+  backdrop-filter: grayscale(100%);
+  position: absolute;
+  inset: 0;
+  transform: translateY(0);
+  transition: transform 0.5s ;
+}
+
+.section4 .row .gray-overlay:hover {
+  transform: translateY(-100%);
+}
+
+.section5 .i-bg {
+  background-color: var(--yellow);
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+}
+
+.section5 .card {
+  --bs-card-border-radius: 18px;
+}
+
+.section5 .form-control,
+.section5 .form-select {
+  border: var(--bs-border-width) solid var(--border-color) !important;
+  background-color: #364153;
+}
+
+.section5 .form-control:focus,
+.section5 .form-select:focus {
+  border: 3px solid var(--yellow) !important;
+  box-shadow: none !important;
+}
+
+.section5 .form-control::placeholder {
+  color: rgba(255, 255, 255, 0.4) !important;
+}
+
+.section5 .border-top {
+  --bs-border-color: #2a3546;
+}
+
+.section5 .end p {
+  font-size: 14px;
+  font-family: ChakraPetch-400;
+  color: oklch(0.707 0.022 261.325);
+}
+
+.section5 .end span {
+  font-size: 24px;
+  font-family: ChakraPetch-700;
+  color: var(--yellow);
+}
+
+.section5 .icons i {
+  background-color: black;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--yellow);
+  transition: background-color 0.12s;
+}
+
+.section5 .icons i:hover {
+  background-color: #2a3c1d;
+}
+
+.footer-links li {
+  margin-bottom: 12px;
+}
+
+.footer-links a {
+  color: rgba(255, 255, 255, 0.5);
+  text-decoration: none;
+  font-family: ChakraPetch-400;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #cbfe1c;
+}
+
+.footer-icon {
+  color: rgba(255, 255, 255, 0.5);
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.footer-icon:hover {
+  color: #cbfe1c;
+}
